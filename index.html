@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>REPASA DIVERTIDAMENTE</title>
+    <link rel="stylesheet" href="visual.css">
+</head>
+
+<body>
+
+   <!-- ================= LOGIN ================= -->
+<div id="login" class="login-libro">
+    <div class="contenido-libro">
+        <h1>REPASA DIVERTIDAMENTE</h1>
+
+        <p>
+            Refuerza y deja volar tu imaginación con <br>
+            las técnicas de estudio para lengua <br>
+            y literatura
+        </p>
+
+        <input type="text" id="nombre" placeholder="Nombre"
+               oninput="this.value=this.value.toUpperCase()">
+        <input type="number" id="edad" placeholder="Edad">
+
+        <select id="genero">
+            <option value="">Género</option>
+            <option value="F">Femenino</option>
+            <option value="M">Masculino</option>
+        </select>
+
+        <button onclick="ingresar()">Ingresar</button>
+    </div>
+</div>
+
+
+    <!-- ================= CONTENIDO ================= -->
+<div id="contenido" class="oculto fondo-educativo">
+
+    <div class="banner">
+        <img src="banner.jpg" alt="Banner animado">
+    </div>
+
+    <h2 id="mensaje" class="mensaje-bienvenida"></h2>
+
+    <nav class="menu">
+        <h1 class="titulo-principal">REPASA DIVERTIDAMENTE</h1>
+        <ul>
+            <li onclick="mostrarSeccion('inicio')">INICIO</li>
+            <li onclick="mostrarSeccion('quienes')">¿QUIÉNES SOMOS?</li>
+            <li onclick="mostrarSeccion('l1')">LECCIÓN #1</li>
+            <li onclick="mostrarSeccion('l2')">LECCIÓN #2</li>
+            <li onclick="mostrarSeccion('l3')">LECCIÓN #3</li>
+            <li onclick="mostrarSeccion('l4')">LECCIÓN #4</li>
+            <li onclick="mostrarSeccion('l5')">LECCIÓN #5</li>
+            <li onclick="mostrarSeccion('juegos')">JUEGOS</li>
+        </ul>
+    </nav>
+
+    <!-- AQUÍ VAN TUS SECCIONES -->
+
+            <!-- ================= INICIO ================= -->
+            <section id="inicio">
+                <div class="bloque">
+                    <div class="texto">
+                        <p>"REPASA DIVERTIDAMENTE" te ayudara a desarrollar y reforzar más tus habilidades
+                            <br> literarias y comprender completamente sobre temas de crucial entendimiento
+                            <br>en la vida diaria,como lo es lectura comprensiva y formación del vocabulario
+                        </p>
+
+                        <p>Es importante que practiques 3 a 4 veces al día por ello hemos preparado actividades
+                            <br> divertidas para ti ambientadas al nivel educativo de 8ctavo año de educación básica
+                            superior.
+                        </p>
+
+                        <p>
+                            Somos una propuesta educativa que utiliza herramientas
+                            <br>digitales para apoyar el aprendizaje de forma dinámica
+                            <br>y accesible. Nuestra visión es contribuir al desarrollo
+                            <br>de habilidades lectoras y comunicativas, complementando
+                            <br>el trabajo realizado en el aula y promoviendo un aprendizaje
+                            <br>autónomo y significativo.
+                        </p>
+                    </div>
+
+                    <div class="imagen">
+                        <img src="inicio.jpg" alt="inicio">
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= QUIÉNES SOMOS ================= -->
+            <section id="quienes" class="oculto">
+                <div class="bloque">
+                    <div class="texto">
+                        <p>Somos un proyecto educativo enfocado en el desarrollo de
+                            <br>herramientas digitales que apoyen el aprendizaje del área
+                            <br> de Lengua y Literatura. Nuestro objetivo es ofrecer un
+                            <br>espacio accesible y didáctico donde los estudiantes puedan
+                            <br>reforzar sus conocimientos de manera autónoma, utilizando
+                            <br>recursos interactivos que fomenten el interés por la lectura
+                            <br>y el análisis de textos.
+                            <br>Creemos que el aprendizaje puede ser más efectivo cuando se
+                            <br>combina la tecnología con metodologías claras y adaptadas al
+                            <br> nivel educativo de los estudiantes.
+                        </p>
+                    </div>
+
+                    <div class="imagen">
+                        <img src="quienes.jpg" alt="quienes Somos">
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= LECCIÓN 1 ================= -->
+            <section id="l1" class="oculto">
+                <h2>LECTURA COMPRENSIVA</h2>
+                <div class="bloque">
+                    <button class="btn-toggle" onclick="toggleTexto(this)">
+    📘 ¿QUÉ SIGNIFICA?
+</button>
+                    <div class="contenido-interactivo oculto">
+                        <p>
+En lectura comprensiva exploraremos cómo identificar de manera clara y precisa
+<br>las ideas principales y los detalles más relevantes de un texto. Este
+<br>conocimiento permitirá a los estudiantes comprender mejor las historias
+<br>y extraer el contexto y las ideas fundamentales. La lectura comprensiva no es
+<br>simplemente pasar los ojos por encima de las palabras o pronunciarlas correctamente;
+<br>es un proceso psicolingüístico complejo donde el lector interactúa con el texto para
+<br>construir significado. Se trata de una decodificación profunda que va más allá de
+<br>lo literal, permitiendo que el receptor identifique ideas principales, comprenda
+<br>el contexto, interprete las intenciones del autor y relacione lo que está leyendo
+<br>con sus propios conocimientos previos.
+<br>Esto significa que la lectura comprensiva te ayuda a desarrollar tu propio razonamiento,
+<br>lo cual es útil en los estudios para leer, comprender y sacar tus propias conclusiones.
+</p>
+
+<p>
+Ejemplos:
+<br><br>Ejemplo 1: Si leemos un cuento sobre un dragón que protege un tesoro,
+<br>la idea principal podría ser la aventura del dragón, mientras que
+<br>los detalles incluirían cómo el dragón protege su tesoro y las situaciones que enfrenta.
+<br><br>Ejemplo 2: En un artículo sobre el cambio climático, la idea principal
+<br>sería la importancia de cuidar el medio ambiente, y los detalles
+<br>serían las consecuencias del calentamiento global y las acciones necesarias para mitigarlo.
+</p>
+
+<p>
+• Apropiamiento del conocimiento: No te limites a memorizar datos aislados.
+<br>Al comprender, logras que la información "haga clic" en tu mente,
+<br>lo que facilita que el aprendizaje sea duradero y no se olvide tras un examen.
+<br>• Desarrolla tu pensamiento crítico: Te ayuda a no aceptar todo lo que lees
+<br>sin antes cuestionarlo. Te permite comparar fuentes y formar tu propia opinión
+<br>basada en argumentos sólidos y no en simples impresiones.
+<br>• Mejorar tu comunicación y vocabulario: Al entender cómo se estructuran las
+<br>ideas de otros, aprenderás a organizar mejor tus propios pensamientos,
+<br>lo que se traduce en hablar y escribir con mayor claridad y precisión.
+<br>• Resuelve problemas de forma eficiente: Muchos errores en tareas, proyectos
+<br>o en la vida diaria provienen de no entender bien las instrucciones.
+<br>La lectura comprensiva da la seguridad de saber exactamente qué se está pidiendo.
+<br>• Empatizar y expandir tu mundo: Te permite "meterte en la piel" de autores
+<br>de diferentes épocas y culturas, entendiendo realidades que no has vivido
+<br>personalmente, lo cual amplía tu visión del mundo.
+</p>
+
+                    </div>
+
+                    <div class="imagen">
+                        <img src="leccion1.jpg" alt="lectura comprensiva">
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= LECCIÓN 2 ================= -->
+            <section id="l2" class="oculto">
+                <h2>LECTURA CRÍTICA</h2>
+                <div class="bloque">
+                    <button class="btn-toggle" onclick="toggleTexto(this)">
+    📘 ¿QUÉ SIGNIFICA?
+</button>
+                    <div class="contenido-interactivo oculto">
+                        <p>
+En la lectura crítica aprenderemos a analizar y cuestionar lo que leemos,
+<br>evaluando los argumentos presentados y formando opiniones propias.
+<br>Este enfoque crítico es esencial para desarrollar un pensamiento
+<br>analítico. La lectura crítica es el nivel más alto de interacción entre un
+<br>lector y un texto. Mientras que la lectura comprensiva se enfoca en qué dice
+<br>el autor, la lectura crítica se pregunta por qué o cómo lo sostiene.
+<br>Es un ejercicio de evaluación y juicio donde no se acepta la información
+<br>de forma pasiva, sino que se analiza la validez de los argumentos, la
+<br>calidad de la evidencia y la presencia de prejuicios. El pensamiento
+<br>crítico consiste en leer con una constante evaluación de cada idea que se
+<br>encuentra. Es la capacidad no solo de leer, sino de entender el mensaje
+<br>para juzgar su validez y honestidad.
+<br>• Solidez argumentativa: Al saber identificar las fallas en los textos,
+<br>se adquiere la capacidad de construir trabajos y opiniones más fuertes,
+<br>lógicos y difíciles de refutar.
+<br>• Libertad de pensamiento: Permite decidir qué ideas quiero que formen
+<br>parte de mis creencias, en lugar de aceptar automáticamente lo que otros
+<br>dicen solo porque está escrito.
+</p>
+
+<p>
+Ejemplo 1: Si leemos una noticia sobre un nuevo invento, evaluaremos si las
+<br>afirmaciones están respaldadas por hechos o solo por opiniones.
+<br><br>Ejemplo 2: En un ensayo sobre la tecnología, identificaremos si el autor
+<br>presenta argumentos sólidos o si hay sesgos en la información.
+</p>
+
+                    </div>
+
+                    <div class="imagen">
+                        <img src="leccion2.jpg" alt="lectura critica">
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= LECCIÓN 3 ================= -->
+            <section id="l3" class="oculto">
+                <h2>IDENTIFICACIÓN DE TEMAS</h2>
+                <div class="bloque">
+              <button class="btn-toggle" onclick="toggleTexto(this)">
+    📘 ¿QUÉ SIGNIFICA?
+</button>
+                    <div class="contenido-interactivo oculto">
+                        <p>
+La identificación de temas consiste en descubrir el tema principal y
+<br>las ideas secundarias de cualquier texto. Este proceso nos permite
+<br>desentrañar el contenido esencial y comprender mejor la estructura del
+<br>material leído. No se trata solo de leer una historia o un artículo,
+<br>sino de señalar la o las ideas o el concepto universal que el autor está
+<br>tratando de transmitir. En otras palabras, es la capacidad de responder a
+<br>la pregunta: ¿De qué se trata esto, más allá de los personajes o los datos?
+</p>
+
+<p>
+Con la identificación de temas se desarrollan varias habilidades importantes:
+<br>• Conectar puntos invisibles: Te permite ver que dos textos que parecen
+<br>totalmente diferentes pueden estar hablando del mismo tema, como la soledad.
+<br>Esto expande la capacidad de análisis.
+<br>• Sintetizar información masiva: En lugar de perderse en los detalles,
+<br>aprendes a agrupar la información bajo grandes conceptos. Esto hace que
+<br>estudiar sea mucho más sencillo.
+<br>• Mejorar la redacción: Al comprender cómo se estructura un tema,
+<br>puedes escribir tus propios textos con una idea clara, evitando desviarte
+<br>por otros temas y logrando que tu mensaje sea más contundente.
+<br>En conclusión, la extracción de ideas principales ayuda a organizar mejor
+<br>los pensamientos y facilita estudiar de manera más efectiva.
+</p>
+
+<p>
+Ejemplo 1: En un relato sobre un viaje a la selva,
+<br>el tema principal podría ser la aventura en la naturaleza,
+<br>y las ideas secundarias serían los encuentros con animales,
+<br>los retos del camino y las experiencias personales de los protagonistas.
+</p>
+
+<p>
+Ejemplo 2: En un texto sobre la historia de la música,
+<br>el tema principal sería la evolución musical a lo largo del tiempo,
+<br>y las ideas secundarias incluirían los diferentes géneros,
+<br>artistas representativos y movimientos culturales que influyeron en la música.
+</p>
+
+                    </div>
+
+                    <div class="imagen">
+                        <img src="leccion3.jpg" alt="identificación de temas">
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= LECCIÓN 4 ================= -->
+            <section id="l4" class="oculto">
+                <h2>INDIFERENCIA Y CONTEXTO</h2>
+                <div class="bloque">
+                  <button class="btn-toggle" onclick="toggleTexto(this)">
+    📘 ¿QUÉ SIGNIFICA?
+</button>
+                    <div class="contenido-interactivo oculto">
+                       <p>
+<br>En esta sección aprenderemos a leer entre líneas, es decir, a usar las pistas
+<br>que nos da el texto para descubrir significados que no aparecen de forma directa.
+<br>Esta habilidad se llama inferencia y es fundamental en el estudio del lenguaje,
+<br>ya que nos ayuda a comprender mejor lo que leemos, a interpretar emociones,
+<br>intenciones y situaciones, y a desarrollar un pensamiento más crítico.
+</p>
+
+<p>
+Ejemplo 1:<br>
+<br>Si en un texto se describe a un personaje con “la cara roja, las manos sudorosas
+<br>y la voz temblorosa”, aunque el autor no diga explícitamente cómo se siente,
+<br>podemos inferir que está nervioso, avergonzado o muy emocionado. Esto se logra
+<br>al relacionar esas descripciones con experiencias que conocemos en la vida real.
+</p>
+
+<p>
+Ejemplo 2:<br>
+<br>En una historia, si un personaje guarda silencio después de que le hacen una
+<br>pregunta importante, podemos inferir que se siente incómodo, que duda en responder
+<br>o que intenta ocultar algo. El silencio, en este caso, funciona como una pista
+<br>que nos ayuda a comprender mejor la situación y el comportamiento del personaje.
+</p>
+
+<p>
+<br>La inferencia es muy importante en el estudio del lenguaje porque mejora la
+<br>comprensión lectora, permite interpretar textos literarios con mayor profundidad
+<br>y ayuda a entender mensajes implícitos en conversaciones, cuentos, noticias
+<br>y textos académicos. Además, fortalece la capacidad de análisis, la creatividad
+<br>y el pensamiento reflexivo, habilidades esenciales para un buen desempeño escolar.
+</p>
+
+                    
+                    </div>
+
+                    <div class="imagen">
+                        <img src="leccion4.jpg" alt="indiferencia y contexto">
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= LECCIÓN 5 ================= -->
+            <section id="l5" class="oculto">
+                <h2>ESTRUCTURA DE TEXTOS</h2>
+                <div class="bloque">
+                      <button class="btn-toggle" onclick="toggleTexto(this)">
+    📘 ¿QUÉ SIGNIFICA?
+</button>
+                    <div class="contenido-interactivo oculto">
+                        <p>
+En esta sección, exploraremos cómo se construyen los textos,
+<br>identificando la introducción, el desarrollo y la conclusión.
+<br>Este conocimiento nos permitirá analizar y crear textos con una
+<br>estructura coherente.
+<br>La estructura de los textos es la forma en la que se organiza un 
+<br>texto para que el mensaje sea claro y fácil de comprender. No se 
+<br>trata solo de escribir ideas al azar, sino de ordenarlas de manera 
+<br>lógica para que el lector pueda seguir el hilo del contenido. 
+<br>Generalmente, un texto se divide en introducción, desarrollo y conclusión,
+<br>partes que permiten presentar el tema, explicarlo y cerrarlo correctamente.
+<br>En la introducción se presenta el tema principal y se da un contexto general 
+<br>de lo que se va a tratar. El desarrollo es la parte más extensa, donde se 
+<br>explican las ideas principales, se amplían conceptos y se incluyen 
+<br>ejemplos. Finalmente, la conclusión resume lo más importante del texto o 
+<br>deja una reflexión final.
+<br>• Ordenar ideas: La estructura permite organizar la información de forma 
+<br>clara, evitando confusiones y repeticiones innecesarias.
+<br>• Facilitar la comprensión: Un texto bien estructurado ayuda al lector a entender mejor 
+<br>el mensaje y a identificar las ideas principales.
+<br>• Mejorar la redacción: Al conocer la estructura de un texto, puedes 
+<br>escribir de manera más clara, coherente y directa, sin desviarte del 
+<br>tema principal.
+<br>• Optimizar el estudio: Una buena estructura permite identificar 
+<br>rápidamente la información importante, lo que hace que estudiar y 
+<br>resumir sea más sencillo.
+<br>En conclusión, la estructura de los textos es fundamental para comunicar ideas de 
+<br>manera efectiva, ya que permite organizar el pensamiento, mejorar la 
+<br>comprensión lectora y expresar mensajes de forma clara y ordenada.
+</p>
+
+<p>
+<br>Ejemplo 1: Un artículo de opinión comienza con una introducción
+<br>que presenta el tema, luego desarrolla argumentos y concluye con
+<br>una opinión final.
+<br><br>Ejemplo 2: Un cuento tiene una introducción que presenta a los
+<br>personajes, un desarrollo con la trama y una conclusión que
+<br>resuelve el conflicto.
+</p>
+
+                    </div>
+
+                    <div class="imagen">
+                        <img src="leccion5.jpg" alt="estructura de textos">
+                    </div>
+                </div>
+            </section>
+
+           <!-- ================= JUEGOS ================= -->
+<section id="juegos" class="oculto juegos">
+
+    <h2>🎮 ES LA HORA DE LAS ACTIVIDADES PRÁCTICAS 🎮</h2>
+
+    <!-- JUEGO 1 -->
+    <div class="juego-card">
+        <h2>Responde el siguiente QUIZ de lectura comprensiva</h2>
+        <p>
+            Pon a prueba lo leído respondiendo la siguiente actividad.
+            <br>Lee cada pregunta con atención antes de responder.
+        </p>
+
+        <a href="https://create.kahoot.it/share/lectura-comprensiva/4181f0e8-bbc3-4ada-8278-54d709ed0587"
+           target="_blank" class="btn-kahoot">JUGAR</a>
+    </div>
+
+    <!-- JUEGO 2 -->
+    <div class="juego-card">
+        <h2>Identifica la idea principal o secundaria según indique el texto</h2>
+        <p>
+            Juega este divertidísimo juego, con las respuestas correctas podrás
+            <br>lograr que la rana cruce del otro lado.
+        </p>
+
+        <iframe width="300" height="300"
+            src="https://es.educaplay.com/juego/27369127-idenfitica_las_ideas_principales_y_secundarias_segun_indique_el_texto.html"
+            allowfullscreen></iframe>
+    </div>
+
+    <!-- JUEGO 3 -->
+    <div class="juego-card">
+        <h2>Unir con Línea los sinónimos y antónimos</h2>
+        <p>
+            Desafíate y prueba identificar cada palabra con su respectiva pareja.
+        </p>
+
+        <iframe width="300" height="300"
+            src="https://es.educaplay.com/juego/27368987-empareja_sinonimos_y_antonimos_dificiles.html"
+            allowfullscreen></iframe>
+    </div>
+
+    <!-- JUEGO 4 -->
+    <div class="juego-card">
+        <h2>Responde las siguientes preguntas</h2>
+        <p>
+            Identifica y responde correctamente las preguntas sobre
+            <br>los mensajes implícitos y palabras por contexto.
+        </p>
+
+        <iframe width="300" height="300"
+            src="https://es.educaplay.com/juego/27371229-responde_las_preguntas_de_si_y_no.html"
+            allowfullscreen></iframe>
+    <!-- Sopa de letras: Técnicas de Estudio de Lengua y Literatura (Educaplay) -->
+<div class="educaplay-game">
+    <p>
+    Disfruta de esta sopa de letras sobre técnicas de estudio en lengua y literatura. Encuentra
+    <br>palabras relacionadas con estrategias como lectura, escritura, análisis, vocabulario y estructura.
+</p>
+    <iframe 
+        allow="fullscreen; autoplay; allow-top-navigation-by-user-activation" 
+        allowfullscreen 
+        width="795" 
+        height="690" 
+        frameborder="0" 
+        src="https://www.educaplay.com/game/27370627-word_search_tecnicas_de_estudio_de_lengua_y_literatura.html">
+    </iframe>
+</div>
+<!-- Juego: Rincones de estudio: Lengua y Literatura (Educaplay) -->
+<div class="educaplay-game">
+    <p>
+    Disfruta de este juego interactivo “Rincones de estudio: Lengua y Literatura”,
+    donde podrás practicar contenidos y técnicas de estudio relacionados con lengua
+    y literatura de forma lúdica.
+</p>
+    <iframe
+        allow="fullscreen; autoplay; allow-top-navigation-by-user-activation"
+        allowfullscreen
+        width="795"
+        height="690"
+        frameborder="0"
+        src="https://www.educaplay.com/game/27370786-rincones_de_estudio_lengua_y_literatura.html">
+    </iframe>
+</div>
+<!-- Juego: Técnicas de estudio para Lengua y Literatura (Educaplay) -->
+<div class="educaplay-game">
+    <p>
+    En este juego podrás practicar diferentes aspectos de las técnicas de estudio
+    aplicadas a lengua y literatura mediante una actividad interactiva tipo crucigrama
+    diseñada para reforzar estos conceptos.
+</p>
+    <iframe
+        allow="fullscreen; autoplay; allow-top-navigation-by-user-activation"
+        allowfullscreen
+        width="795"
+        height="690"
+        frameborder="0"
+        src="https://www.educaplay.com/game/27370866-tecnicas_de_estudio_para_lengua_y_literatura.html">
+    </iframe>
+</div>
+<!-- Juego: Técnicas de Estudio: Lengua y Literatura (Relacionar Columnas - Educaplay) -->
+<div class="educaplay-game">
+    <p>
+    Disfruta de esta actividad interactiva de relacionar columnas sobre técnicas de estudio
+    en Lengua y Literatura, diseñada para reforzar y practicar tus conocimientos. :contentReference[oaicite:2]{index=2}
+</p>
+    <iframe
+        allow="fullscreen; autoplay; allow-top-navigation-by-user-activation"
+        allowfullscreen
+        width="795"
+        height="690"
+        frameborder="0"
+        src="https://www.educaplay.com/game/27371049-tecnicas_de_estudio_lengua_y_literatura.html">
+    </iframe>
+</div>
+
+    </div>
+
+</section>
+
+        </div>
+    </div>
+</div>
+    <script src="codigo.js"></script>
+
+</body>
+
+</html>
